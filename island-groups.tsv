@@ -1,18 +1,19 @@
 ID	Group	Color	Islands	Flag	FlagAspect	NameRank	ColorRank
-1	Golden Lion Pirates	#000000	0	-1	0	1	3
-2	The Bloodsail Pirates	#000000	0	6	54	2	4
-3	The Crossguild	#000000	0	-1	0	3	5
-4	The Frostbite Pirates	#000000	0	-1	0	4	6
-5	The Giant Warrior Pirates	#000000	0	7	39	5	7
-6	The Infamous Straw Hats	#000000	0	-1	0	6	8
-7	The Marines	#005aff	0	3	75	7	1
-8	The Paw Paw Pirates	#000000	0	8	89	8	9
-9	The Requiem Pirates	#000000	0	4	50	9	10
-10	The Rocks Pirates	#000000	0	9	89	10	11
-11	The Roger Pirates	#000000	0	0	75	11	12
-12	The Star Pirates	#000000	0	5	50	12	13
-13	The Straw Hats	#000000	0	2	69	13	14
-14	The Thriller Bark Pirates	#000000	0	1	71	14	15
-15	The Unknown Pirates	#000000	0	10	38	15	16
-16	The Vael Pirates	#000000	0	11	57	16	17
-17	The World Government	#005aff	0	12	50	17	2
+1	The World Government	#005aff	28	12	50	18	2
+2	The Rocks Pirates	#000000	17	9	89	11	12
+3	The Star Pirates	#000000	16	5	50	13	14
+4	The Marines	#005aff	13	3	75	8	1
+5	The Giant Warrior Pirates	#000000	3	7	39	6	8
+6	The Roger Pirates	#000000	2	0	75	12	13
+7	Lord Toshi Kingdom	#000000	1	-1	0	2	4
+8	The Thriller Bark Pirates	#000000	1	1	71	15	16
+9	Golden Lion Pirates	#000000	0	-1	0	1	3
+10	The Bloodsail Pirates	#000000	0	6	54	3	5
+11	The Crossguild	#000000	0	-1	0	4	6
+12	The Frostbite Pirates	#000000	0	-1	0	5	7
+13	The Infamous Straw Hats	#000000	0	-1	0	7	9
+14	The Paw Paw Pirates	#000000	0	8	89	9	10
+15	The Requiem Pirates	#000000	0	4	50	10	11
+16	The Straw Hats	#000000	0	2	69	14	15
+17	The Unknown Pirates	#000000	0	10	38	16	17
+18	The Vael Pirates	#000000	0	11	57	17	18
